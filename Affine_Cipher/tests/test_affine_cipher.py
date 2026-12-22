@@ -5,7 +5,7 @@ Unit tests for Affine Cipher.
 
 import unittest
 
-from affine_cipher import (
+from Affine_Cipher.affine_cipher import (
     encrypt_text,
     decrypt_text,
     validate_keys
